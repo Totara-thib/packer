@@ -10,6 +10,7 @@ on:
       - 'main'
       - release/**
       - feature/**
+      - tmp-ci-run
   pull_request:
 
 permissions:
